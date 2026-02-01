@@ -11,7 +11,7 @@ The objective of this task is to **design and develop a professional, responsive
 
 
 **🌍 Live Website**  
-👉 Deployment in progress
+👉 https://araveetimahendra.github.io/FUTURE_FS_03/
 
 
 **💻 GitHub Repository**  
