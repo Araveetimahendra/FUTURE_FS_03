@@ -15,7 +15,7 @@ The objective of this task is to **design and develop a professional, responsive
 
 
 **💻 GitHub Repository**  
-👉 https://github.com/Araveetimahendra/FUTURE_FS_03
+👉 https://github.com/Araveetimahendra/FUTURE_FS_03.git
 
 ---
 
